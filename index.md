@@ -20,7 +20,7 @@ perte de sens, problèmes de confiance, émergence d'événements traumatiques, 
 
 ## Me contacter
 
-![melanie comte](img/melanie_comte_portrait.jpg)
+![melanie comte](img/melanie_comte_home.jpg)
 
 * **email** : contact@monetoilepolaire.fr
 * **cabinet** : Saint-Mandé (94, Val de Marne)
