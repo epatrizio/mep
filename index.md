@@ -7,10 +7,13 @@ layout: default
 Formée et certifiée des **Méthodes PEAT** qui se situent au carrefour de la **psychologie** et de la **sophrologie**,
 ces méthodes permettent un retour au calme pour un travail constructif grâce à des outils variés.
 Elles permettent également de travailler sur plusieurs plans : pensées, émotions, ressentis corporels.
-
 Je travaille aussi avec différentes techniques de **respiration**, clé d'un bien être durable.
 
-Etant mère de deux garçons, je connais bien les défis auxquels sont confrontés les **jeunes** et leurs **parents**.
+L'**adolescence** et l'entrée dans l'âge adulte sont des périodes de **transitions majeures**, au cours
+desquelles se construisent l'identité, l'estime de soi, la capacité à faire des choix et le rapport aux autres.
+Dans un contexte marqué par la pression sociale, l'omniprésence des réseaux sociaux, la comparaison permanente et,
+pour certains jeunes, une perte de repères ou de sens, il apparaît nécessaire de proposer des espaces
+sécurisés où ils puissent prendre du recul, réfléchir à qui ils sont et mieux comprendre ce qui les anime.
 
 Les motifs de consultations principaux sont :
 Troubles de l'anxiété, troubles compulsifs, troubles du sommeil, difficultés d'affirmation de soi,

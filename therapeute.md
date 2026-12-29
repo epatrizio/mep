@@ -63,10 +63,13 @@ Poser des mots sur une situation c'est déjà prendre du recul, ce qui permet de
 
 ### Adolescents et jeunes adultes
 
-Étant moi-même mère de 2 ados, je suis au cœur des défis et des difficultés rencontrées par les jeunes
+Étant moi-même mère de 2 *ados*, je suis au cœur des défis et des difficultés rencontrées par les jeunes
 dans le monde d'aujourd'hui.\
 Tous les outils dont je dispose me permettent de m'adapter aux maux/mots pour répondre au mieux
-aux besoins et apporter un mieux être réel et durable.
+aux besoins et apporter un mieux être réel et durable. Lors des séances, je mets en place un cadre
+bienveillant, neutre et stimulant pour explorer leur singularité, identifier leurs ressources personnelles,
+mettre des mots sur leurs motivations, leurs valeurs, leurs centres d'intérêt et leurs forces,
+afin de favoriser des choix plus ajustés dans leur parcours.
 
 ### Enfants
 
